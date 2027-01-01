@@ -844,6 +844,7 @@ LegalBuildCode BuildAssistant::isLocationLegalToBuild( const Coord3D *worldPos,
 																											 Object *builderObject,
 																											 Player *player)
 {
+	return LBC_OK;
 
 	/* You just can't never build off the map, regardless of options.  jba. */			
 	Region3D mapExtent;
